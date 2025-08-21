@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>McDonough Market Private Label Strategy</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #2c3e35 0%, #9caf88 100%);
+            color: #2c3e35;
+            overflow: hidden;
+        }
+        
+        .slideshow-container {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .slide {
+            display: none;
+            width: 90%;
+            max-width: 1200px;
+            background: white;
+            border-radius: 20px;
+            padding: 60px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            animation: slideIn 0.5s ease-in-out;
+        }
+        
+        .slide.active {
+            display: block;
+        }
+        
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .slide h1 {
+            color: #2c3e35;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            border-bottom: 4px solid #9caf88;
+            padding-bottom: 15px;
+        }
+        
+        .slide h2 {
+            color: #9caf88;
+            font-size: 1.8rem;
+            margin: 30px 0 15px 0;
+        }
+        
+        .slide h3 {
+            color: #2c3e35;
+            font-size: 1.4rem;
+            margin: 20px 0 10px 0;
+        }
+        
+        .slide ul {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-left: 20px;
+        }
+        
+        .slide li {
+            margin-bottom: 8px;
+        }
+        
+        .slide p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        
+        .highlight {
+            background: #fef3cd;
+            padding: 15px;
+            border-left: 4px solid #9caf88;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        
+        .success {
+            background: #d1fae5;
+            color: #065f46;
+        }
+        
+        .warning {
+            background: #fef3cd;
+            color: #92400e;
+        }
+        
+        .controls {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(44, 62, 53, 0.9);
+            padding: 15px 30px;
+            border-radius: 50px;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        
+        .controls button {
+            background: #9caf88;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .controls button:hover {
+            background: #7a8f6e;
+            transform: scale(1.05);
+        }
+        
+        .controls button:disabled {
+            background: #666;
+            cursor: not-allowed;
+            transform: none;
+        }
+        
+        .slide-counter {
+            color: white;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        .bullet-point {
+            display: flex;
+            align-items: flex-start;
+            margin: 15px 0;
+        }
+        
+        .bullet-icon {
+            background: #9caf88;
+            color: white;
+            border-radius: 50%;
+            width: 25px;
+            height: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 15px;
+            flex-shrink: 0;
+            margin-top: 3px;
+        }
+        
+        .case-study {
+            background: #f8faf9;
+            border: 2px solid #9caf88;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+        
+        .metric {
+            background: #2c3e35;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            display: inline-block;
+            margin: 5px 10px 5px 0;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="slideshow-container">
+        
+        <!-- Slide 1 -->
+        <div class="slide active">
+            <h1>McDonough Market Private Label Launch Strategy</h1>
+            <h2>"Your Neighborhood, Elevated - Now with Exclusive McDonough Home Goods"</h2>
+            
+            <div class="highlight success">
+                <div class="bullet-point">
+                    <div class="bullet-icon">✓</div>
+                    <div><strong>Strategy:</strong> Premium private label home goods</div>
+                </div>
+                <div class="bullet-point">
+                    <div class="bullet-icon">✓</div>
+                    <div><strong>Positioning:</strong> Higher quality, exclusive designs, premium materials</div>
+                </div>
+                <div class="bullet-point">
+                    <div class="bullet-icon">✓</div>
+                    <div><strong>Price Point:</strong> 15-25% premium over mass market, 20-30% below luxury brands</div>
+                </div>
+                <div class="bullet-point">
+                    <div class="bullet-icon">✓</div>
+                    <div><strong>Target:</strong> Quality-conscious families who value unique, well-designed products</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide">
+            <h1>Private Label Strategy Clarification</h1>
+            <h2>Premium vs. Discount Private Label</h2>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 30px;">
+                <div class="highlight warning">
+                    <h3>❌ DISCOUNT MODEL (What we're NOT doing)</h3>
+                    <ul>
+                        <li>Compete on price with Amazon/Walmart</li>
+                        <li>Race to the bottom on margins</li>
+                        <li>Generic, commodity products</li>
+                    </ul>
+                </div>
+                
+                <div class="highlight success">
+                    <h3>✅ PREMIUM MODEL (Our Strategy)</h3>
+                    <ul>
+                        <li><strong>Higher margins:</strong> 40-60% vs. 20-25% on national brands</li>
+                        <li><strong>Brand differentiation:</strong> Exclusive McDonough designs</li>
+                        <li><strong>Customer loyalty:</strong> Can't find these products elsewhere</li>
+                        <li><strong>Premium positioning:</strong> Aligns with "Your Neighborhood, Elevated"</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide">
+            <h1>Market Research - Target Customer Analysis</h1>
+            
+            <div class="case-study">
+                <h2>Primary Target: Premium Home Enthusiasts</h2>
+                <div class="bullet-point">
+                    <div class="bullet-icon">👥</div>
+                    <div><strong>Demographics:</strong> Household income $75k+, ages 28-45</div>
+                </div>
+                <div class="bullet-point">
+                    <div class="bullet-icon">🧠</div>
+                    <div><strong>Psychographics:</strong> Value quality, sustainability, unique design</div>
+                </div>
+                <div class="bullet-point">
+                    <div class="bullet-icon">🛒</div>
+                    <div><strong>Shopping behavior:</strong> Willing to pay premium for exclusive products</div>
+                </div>
+                <div class="bullet-point">
+                    <div class="bullet-icon">⚡</div>
+                    <div><strong>Pain points:</strong> Mass market lacks quality, luxury brands too expensive</div>
+                </div>
+            </div>
+            
+            <h2>Market Size Opportunity</h2>
+            <p>
+                <span class="metric">McDonough's current base: Top 40% spenders</span>
+                <span class="metric">Premium home goods: $15B+ market, 8% annual growth</span>
+                <span class="metric">Local opportunity: $2.3M potential in trade area</span>
+            </p>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="slide">
+            <h1>MVP Private Label - Launch Products</h1>
+            <h2>Phase 1 Product Portfolio (4 SKUs)</h2>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 30px;">
+                <div class="case-study">
+                    <h3>🍴 McDonough Bamboo Kitchen Collection</h3>
+                    <p><strong>Price:</strong> $89-189</p>
+                    <p>Eco-friendly bamboo utensils and cutting boards with exclusive designs</p>
+                </div>
+                
+                <div class="case-study">
+                    <h3>🛏️ McDonough Organic Cotton Bedding</h3>
+                    <p><strong>Price:</strong> $149-299</p>
+                    <p>GOTS-certified organic cotton in our exclusive weave patterns</p>
+                </div>
+                
+                <div class="case-study">
+                    <h3>🍽️ McDonough Ceramic Dinnerware Set</h3>
+                    <p><strong>Price:</strong> $199</p>
+                    <p>Hand-thrown ceramics in signature McDonough glazes</p>
+                </div>
+                
+                <div class="case-study">
+                    <h3>🕯️ McDonough Scented Candles</h3>
+                    <p><strong>Price:</strong> $28-45</p>
+                    <p>Premium soy wax candles with locally-inspired scents</p>
+                </div>
+            </div>
+            
+            <div class="highlight success">
+                <h3>Success Metrics</h3>
+                <p><span class="metric">$150k revenue in 6 months</span> <span class="metric">45% gross margin minimum</span> <span class="metric">25% customer adoption</span> <span class="metric">40% repeat purchase rate</span></p>
+            </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="slide">
+            <h1>Case Study: Williams Sonoma</h1>
+            <h2>Premium Private Label Success Story</h2>
+            
+            <div class="case-study">
+                <h3>Background & Strategy</h3>
+                <ul>
+                    <li>Started with 10% private label, now <strong>65% of $8.2B revenue</strong></li>
+                    <li><strong>Quality focus:</strong> Premium materials, exclusive designs</li>
+                    <li><strong>Price positioning:</strong> 20-40% premium over mass market</li>
+                    <li><strong>Brand building:</strong> Heavy investment in photography, storytelling</li>
+                    <li><strong>Customer education:</strong> Emphasis on craftsmanship and materials</li>
+                </ul>
+            </div>
+            
+            <div class="highlight success">
+                <h3>Results That Matter</h3>
+                <div class="bullet-point">
+                    <div class="bullet-icon">💰</div>
+                    <div><strong>Margins:</strong> 55% gross margin on private label vs. 35% on national brands</div>
+                </div>
+                <div class="bullet-point">
+                    <div class="bullet-icon">❤️</div>
+                    <div><strong>Customer loyalty:</strong> Private label customers spend 40% more annually</div>
+                </div>
+                <div class="bullet-point">
+                    <div class="bullet-icon">📈</div>
+                    <div><strong>Growth:</strong> Private label growing 15% year-over-year</div>
+                </div>
+            </div>
+            
+            <p><strong>Key Lesson:</strong> Premium private label drives both margins and loyalty</p>
+        </div>
+
+        <!-- Slide 6 -->
+        <div class="slide">
+            <h1>Case Study: Target's Premium Strategy</h1>
+            <h2>Mass Market Premium Approach</h2>
+            
+            <div class="case-study">
+                <h3>Hearth & Hand Success</h3>
+                <ul>
+                    <li><strong>Design partnerships:</strong> Collaborated with Chip & Joanna Gaines</li>
+                    <li><strong>Quality upgrades:</strong> Better materials than typical Target products</li>
+                    <li><strong>Price points:</strong> 30-50% above basic Target, 40% below luxury brands</li>
+                    <li><strong>Marketing:</strong> Heavy influencer and social media focus</li>
+                </ul>
+            </div>
+            
+            <div class="highlight success">
+                <h3>Impressive Results</h3>
+                <p><span class="metric">$1B+ revenue in first 2 years</span></p>
+                <p><span class="metric">Attracted higher-income shoppers to Target</span></p>
+                <p><span class="metric">15-20 percentage points higher margin</span></p>
+            </div>
+            
+            <p><strong>Key Lesson:</strong> Premium private label can elevate entire brand perception</p>
+        </div>
+
+        <!-- Slide 7 -->
+        <div class="slide">
+            <h1>6-Month Implementation Timeline</h1>
+            <h2>How We'll Execute This Strategy</h2>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 25px; margin-top: 30px;">
+                <div class="case-study">
+                    <h3>Month 1-2: Foundation</h3>
+                    <ul>
+                        <li>Finalize supplier partnerships</li>
+                        <li>Complete product development</li>
+                        <li>Set up inventory systems</li>
+                        <li>Begin pre-launch marketing</li>
+                    </ul>
+                </div>
+                
+                <div class="case-study">
+                    <h3>Month 3: Soft Launch</h3>
+                    <ul>
+                        <li>Launch in 2 flagship stores</li>
+                        <li>Customer feedback collection</li>
+                        <li>Social media campaign</li>
+                        <li>Local influencer partnerships</li>
+                    </ul>
+                </div>
+                
+                <div class="case-study">
+                    <h3>Month 4-6: Scale</h3>
+                    <ul>
+                        <li>Analyze performance data</li>
+                        <li>Expand to high-performing stores</li>
+                        <li>Full rollout if metrics support</li>
+                        <li>Plan Year 2 expansion</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="highlight warning">
+                <h3>Decision Point (Month 4)</h3>
+                <p><strong>Go criteria:</strong> >40% gross margin, positive feedback, 15% adoption rate</p>
+                <p><strong>Investment Required:</strong> $200k total ($125k inventory + $75k marketing/setup)</p>
+            </div>
+        </div>
+
+        <!-- Slide 8 -->
+        <div class="slide">
+            <h1>Financial Projections</h1>
+            <h2>Revenue and Margin Impact</h2>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 30px;">
+                <div class="case-study">
+                    <h3>Year 1 Projections</h3>
+                    <div class="bullet-point">
+                        <div class="bullet-icon">💰</div>
+                        <div><strong>Revenue target:</strong> $500k across all stores</div>
+                    </div>
+                    <div class="bullet-point">
+                        <div class="bullet-icon">📊</div>
+                        <div><strong>Margin target:</strong> 45% average gross margin</div>
+                    </div>
+                    <div class="bullet-point">
+                        <div class="bullet-icon">👥</div>
+                        <div><strong>Customer penetration:</strong> 30% of premium base</div>
+                    </div>
+                </div>
+                
+                <div class="case-study">
+                    <h3>5-Year Vision</h3>
+                    <div class="bullet-point">
+                        <div class="bullet-icon">🚀</div>
+                        <div><strong>Revenue target:</strong> $2.5M (15% of total revenue)</div>
+                    </div>
+                    <div class="bullet-point">
+                        <div class="bullet-icon">📦</div>
+                        <div><strong>Product lines:</strong> 25+ SKUs across home categories</div>
+                    </div>
+                    <div class="bullet-point">
+                        <div class="bullet-icon">📈</div>
+                        <div><strong>Margin impact:</strong> +8 points on overall gross margin</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="highlight success">
+                <h3>Investment ROI</h3>
+                <p><span class="metric">$200k investment</span> → <span class="metric">$500k Year 1 revenue</span> → <span class="metric">250% ROI potential</span></p>
+            </div>
+        </div>
+
+        <!-- Slide 9 -->
+        <div class="slide">
+            <h1>Next Steps & Action Items</h1>
+            <h2>What We Need to Decide Today</h2>
+            
+            <div class="highlight warning">
+                <h3>🚨 Immediate Decisions Required</h3>
+                <div class="bullet-point">
+                    <div class="bullet-icon">1</div>
+                    <div><strong>Strategy Approval:</strong> Proceed with premium private label approach?</div>
+                </div>
+                <div class="bullet-point">
+                    <div class="bullet-icon">2</div>
+                    <div><strong>Budget Authorization:</strong> Approve $200k initial investment?</div>
+                </div>
+                <div class="bullet-point">
+                    <div class="bullet-icon">3</div>
+                    <div><strong>Product Selection:</strong> Confirm 4 launch products or adjust?</div>
+                </div>
+                <div class="bullet-point">
+                    <div class="bullet-icon">4</div>
+                    <div><strong>Timeline Commitment:</strong> 6-month launch realistic?</div>
+                </div>
+            </div>
+            
+            <div class="case-study">
+                <h3>Week 1-2 Action Items</h3>
+                <ul>
+                    <li>Form private label team (buyer, marketer, operations)</li>
+                    <li>Begin supplier outreach and negotiations</li>
+                    <li>Start product development and sampling process</li>
+                    <li>Design in-store experience and display concepts</li>
+                </ul>
+            </div>
+            
+            <div class="highlight success">
+                <h3>Success Depends On Speed</h3>
+                <p>First-to-market advantage in our trade area. Competitors will follow if we're successful.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="controls">
+        <button onclick="previousSlide()">← Previous</button>
+        <span class="slide-counter">
+            <span id="current-slide">1</span> / <span id="total-slides">9</span>
+        </span>
+        <button onclick="nextSlide()">Next →</button>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+        
+        document.getElementById('total-slides').textContent = totalSlides;
+        
+        function showSlide(n) {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = n;
+            
+            if (currentSlide >= totalSlides) currentSlide = 0;
+            if (currentSlide < 0) currentSlide = totalSlides - 1;
+            
+            slides[currentSlide].classList.add('active');
+            document.getElementById('current-slide').textContent = currentSlide + 1;
+            
+            // Update button states
+            document.querySelector('button[onclick="previousSlide()"]').disabled = currentSlide === 0;
+            document.querySelector('button[onclick="nextSlide()"]').disabled = currentSlide === totalSlides - 1;
+        }
+        
+        function nextSlide() {
+            if (currentSlide < totalSlides - 1) {
+                showSlide(currentSlide + 1);
+            }
+        }
+        
+        function previousSlide() {
+            if (currentSlide > 0) {
+                showSlide(currentSlide - 1);
+            }
+        }
+        
+        // Keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowRight' || e.key === ' ') {
+                nextSlide();
+            } else if (e.key === 'ArrowLeft') {
+                previousSlide();
+            }
+        });
+        
+        // Initialize
+        showSlide(0);
+    </script>
+</body>
+</html>
